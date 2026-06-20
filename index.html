@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Naye Pankh Foundation</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial;
+        }
+
+        body{
+            background:#f4f4f4;
+            color:#333;
+        }
+
+        header{
+            background:#4CAF50;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        nav{
+            margin-top:10px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:10px;
+        }
+
+        section{
+            padding:40px 20px;
+            text-align:center;
+        }
+
+        .card-container{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            width:250px;
+            border-radius:10px;
+            box-shadow:0 2px 5px gray;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        button{
+            padding:10px 20px;
+            background:#4CAF50;
+            color:white;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        footer{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+
+        .dark{
+            background:#222;
+            color:white;
+        }
+
+        .dark .card{
+            background:#444;
+            color:white;
+        }
+
+        .fade{
+            animation:fadeIn 2s;
+        }
+
+        @keyframes fadeIn{
+            from{
+                opacity:0;
+            }
+            to{
+                opacity:1;
+            }
+        }
+
+        @media(max-width:768px){
+            .card-container{
+                flex-direction:column;
+                align-items:center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="fade">
+    <h1>Naye Pankh Foundation</h1>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <br>
+    <button onclick="darkMode()">Dark Mode</button>
+</header>
+
+<section id="about" class="fade">
+    <h2>About Us</h2>
+    <br>
+    <p>
+        Naye Pankh Foundation works to help needy people through
+        education, food distribution and social welfare programs.
+    </p>
+</section>
+
+<section id="work">
+    <h2>Our Initiatives</h2>
+    <br>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Food Distribution</h3>
+            <p>Providing meals to needy families.</p>
+        </div>
+
+        <div class="card">
+            <h3>Education Support</h3>
+            <p>Helping children continue their studies.</p>
+        </div>
+
+        <div class="card">
+            <h3>Women Welfare</h3>
+            <p>Supporting women health and hygiene.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Our Impact</h2>
+    <br>
+    <h3>10,000+ Meals Served</h3>
+    <h3>5,000+ Children Helped</h3>
+    <h3>1,000+ Volunteers</h3>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <br>
+    <p>Email: info@nayePankh.org</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+    <p>© 2026 Naye Pankh Foundation</p>
+</footer>
+
+<script>
+function darkMode(){
+    document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
